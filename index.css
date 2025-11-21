@@ -1,0 +1,29 @@
+body {
+    background: #000;
+    color: #fff;
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Poppins", sans-serif;
+}
+
+.clock-container {
+    text-align: center;
+}
+
+.time {
+    font-size: 80px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #ffffff;
+    text-shadow: 0 0 20px #00eaff, 0 0 40px #771301;
+}
+
+#date {
+    font-size: 25px;
+    margin-bottom: 15px;
+    color: #48ff00;
+    text-shadow: 0 0 10px #00ff9d;
+}
